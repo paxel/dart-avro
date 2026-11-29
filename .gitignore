@@ -6,3 +6,4 @@ node_modules/
 site-dist/
 fuzz/artifacts/
 tool/bench/java/target/
+/tool/bench/__pycache__
