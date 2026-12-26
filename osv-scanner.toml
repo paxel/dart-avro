@@ -40,3 +40,11 @@ license.ignore = true
 effectiveUntil = 2027-05-21
 reason = """A dependency of minimatch under the same Blue Oak Model License 1.0.0, installed \
 with eslint for linting only."""
+
+[[PackageOverrides]]
+name = "archive"
+version = "4.7.1"
+ecosystem = "Pub"
+license.override = ["MIT"]
+effectiveUntil = 2027-06-26
+reason = "The gate got no licence for archive 4.7.1 from pub.dev; the LICENSE file in the package is MIT."
